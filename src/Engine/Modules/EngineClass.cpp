@@ -57,6 +57,7 @@ namespace Engine
         scriptModule = AddModule<ScriptModule>();
         sceneManager = AddModule<SceneManager>();
         resourceManagerSystem = AddModule<ResourceManager>();
+        audioModule = AddModule<AudioModule>();
 
         LOG("====== Time to Load EngineClass Create: ", timer.ReadMSec(), "ms ======");
         Time::Init();

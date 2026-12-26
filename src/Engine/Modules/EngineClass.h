@@ -16,6 +16,7 @@
 #include "RenderModule.h"
 #include "ScriptModule.h"
 #include <Utility/BackgroundTask.h>
+#include "AudioModule.h"
 
 namespace Engine
 {
@@ -87,6 +88,7 @@ namespace Engine
 		std::shared_ptr<ScriptModule> scriptModule;
 		std::shared_ptr<SceneManager> sceneManager;
 		std::shared_ptr<ResourceManager> resourceManagerSystem;
+		std::shared_ptr<AudioModule> audioModule;
 
 		int targetFrameRate = 60;
 		RenderSettings renderSettings;
