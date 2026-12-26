@@ -16,6 +16,15 @@ add_custom_command(TARGET Editor POST_BUILD
     VERBATIM
 )
 
+# FMOD: runtime DLLs next to the executable
+add_custom_command(TARGET Editor POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different
+        "$<TARGET_FILE:FMOD::Core>"
+        "$<TARGET_FILE:FMOD::Studio>"
+        "$<TARGET_FILE_DIR:Editor>"
+    VERBATIM
+)
+
 if(ENGINE_ENABLE_SCRIPTING)
     # Build ScriptingCore before the Editor
     set(SCRIPTING_PROJECT_DIR "${CMAKE_SOURCE_DIR}/ScriptingCore")

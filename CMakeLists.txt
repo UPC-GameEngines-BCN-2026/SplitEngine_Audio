@@ -39,6 +39,10 @@ if (MSVC)
     add_compile_options(/MP)
 endif()
 
+# FMOD: must come before add_subdirectory so Engine and Editor both get it
+include(FMOD_API/FMOD.cmake)
+link_libraries(FMOD::Studio)
+
 add_subdirectory(src/Engine)
 add_subdirectory(src/Editor)
 

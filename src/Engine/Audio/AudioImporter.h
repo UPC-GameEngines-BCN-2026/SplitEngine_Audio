@@ -2,6 +2,7 @@
 
 #include "AudioClip.h"
 #include "Utility/MetaFiles/AudioMeta.h"
+#include "fmod.hpp"
 
 namespace Engine
 {
