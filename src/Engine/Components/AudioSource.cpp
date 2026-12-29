@@ -6,11 +6,11 @@ namespace Engine
 {
     REGISTER_COMPONENT(AudioSource);
 
-    bool AudioSource::Load(const std::string& eventPath)
+    bool AudioSource::Load(const std::string& audioPath)
     {
         Unload();
-        m_EventInstance = Engine::AudioModule::Get().CreateInstance(eventPath);
-        m_EventPath = eventPath;
+        m_EventInstance = Engine::AudioModule::Get().CreateInstance(audioPath);
+        m_EventPath = audioPath;
         return m_EventInstance != nullptr;
     }
 
