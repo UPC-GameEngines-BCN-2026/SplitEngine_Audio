@@ -14,6 +14,7 @@
 #include <Components/MeshRenderer.h>
 #include <Components/CameraComponent.h>
 #include <Components/SpriteRenderer.h>
+#include <Components/AudioSource.h>
 
 namespace Engine
 {

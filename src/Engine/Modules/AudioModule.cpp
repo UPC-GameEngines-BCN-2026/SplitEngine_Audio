@@ -1,5 +1,6 @@
 #include "AudioModule.h"
 #include <fmod_errors.h>   // FMOD_ErrorString
+#include "Components/AudioSource.h"
 
 namespace Engine 
 {
@@ -31,7 +32,7 @@ namespace Engine
 
     void AudioModule::Start()
     {
-
+        AudioSource source{};
     }
 
     void AudioModule::Destroy() 
